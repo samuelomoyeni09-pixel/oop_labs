@@ -1,4 +1,4 @@
-# OOP with Python – Lab Work, CEG 3201, Year 3
+# OOP with Python – Lab Work, CPE/2023/1096, Year 3
 
 ## Student Information
 - **Name:** Omoyeni Samuel Ayomide
